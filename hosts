@@ -24,7 +24,6 @@
 0.0.0.0 cdn.clicktale.net
 0.0.0.0 cdn.segment.io
 0.0.0.0 cdna.clicktale.net
-0.0.0.0 cdnappicons.appsflyer.com
 0.0.0.0 cdnssl.clicktale.net
 0.0.0.0 chartbeat.com
 0.0.0.0 chartbeat.net
@@ -38,15 +37,12 @@
 0.0.0.0 data.mistat.xiaomi.com
 0.0.0.0 dc.webtrends.com
 0.0.0.0 demdex.net
-0.0.0.0 dlsdk.appsflyer.com
 0.0.0.0 events.appsflyer.com
 0.0.0.0 events.hotjar.io
 0.0.0.0 exelator.com
 0.0.0.0 flurry.com
 0.0.0.0 fullstory.com
 0.0.0.0 fvalid.appsflyer.com
-0.0.0.0 gcd-s2s.appsflyer.com
-0.0.0.0 gcdsdk.appsflyer.com
 0.0.0.0 gemius.pl
 0.0.0.0 google-analytics.com
 0.0.0.0 heapanalytics.com
@@ -72,7 +68,6 @@
 0.0.0.0 mouseflow.com
 0.0.0.0 mxpnl.com
 0.0.0.0 omtrdc.net
-0.0.0.0 onelink.appsflyer.com
 0.0.0.0 ots.optimize.webtrends.com
 0.0.0.0 parsely.com
 0.0.0.0 privacy-sandbox.appsflyersdk.com
